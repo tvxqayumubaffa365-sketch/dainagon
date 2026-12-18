@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHARACTER ARCHIVE | オリジナルキャラクター設定資料</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts（スタイリッシュなフォントを読み込み） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+JP:wght@300;400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ヘッダー・ナビゲーション -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-logo">CHARACTER ARCHIVE</h1>
+      <nav class="site-nav">
+        <a href="#characters">Characters</a>
+        <a href="#world">World</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- メインビジュアル -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-sub">ORIGINAL STORY &amp; CHARACTERS</p>
+      <h2 class="hero-title">物語のタイトルをここに入力</h2>
+      <p class="hero-lead">
+        ここに作品全体のキャッチコピーや、短い導入文を書きます。<br>
+        表と裏の顔、交錯する運命――など世界観が伝わる一文を。
+      </p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- キャラクター紹介セクション -->
+    <section id="characters" class="section">
+      <h2 class="section-title">CHARACTERS<span>登場人物</span></h2>
+
+      <!-- キャラクター 1 -->
+      <article class="char-card">
+        <div class="char-image">
+          <!-- 画像を用意したら src="images/char01.png" に変更してください -->
+          <img src="https://placehold.jp/400x600/1a1a24/8e8ea0.png?text=Character+01" alt="キャラクター1の立ち絵">
+        </div>
+        <div class="char-info">
+          <div class="char-header">
+            <span class="char-role">メインキャラクター / 所属など</span>
+            <h3 class="char-name">キャラクター名 <span>CHARACTER NAME</span></h3>
+          </div>
+
+          <p class="char-quote">「ここにキャラクターを象徴する代表的なセリフを入れます。」</p>
+
+          <dl class="char-specs">
+            <div><dt>年齢</dt><dd>26歳</dd></div>
+            <div><dt>身長</dt><dd>190cm</dd></div>
+            <div><dt>誕生日</dt><dd>10月24日</dd></div>
+            <div><dt>一人称 / 二人称</dt><dd>私 / あなた</dd></div>
+          </dl>
+
+          <div class="char-desc">
+            <h4>人物像・性格</h4>
+            <p>
+              ここにキャラクターの性格や背景、表の顔と裏の顔などの詳細設定を記載します。
+              長文を書いても綺麗に折り返される設計になっています。
+            </p>
+          </div>
+
+          <div class="char-dialogue">
+            <h4>サンプルボイス / 掛け合い</h4>
+            <ul>
+              <li><span>通常時：</span>「何か用ですか？ 手短にお願いします。」</li>
+              <li><span>本音・裏：</span>「……逃がすつもりは、最初からありませんよ。」</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- キャラクター 2（増やす場合は article ごとコピペしてください） -->
+      <article class="char-card reverse">
+        <div class="char-image">
+          <img src="https://placehold.jp/400x600/1a1a24/8e8ea0.png?text=Character+02" alt="キャラクター2の立ち絵">
+        </div>
+        <div class="char-info">
+          <div class="char-header">
+            <span class="char-role">サブキャラクター / 相棒など</span>
+            <h3 class="char-name">キャラクター名 2 <span>CHARACTER TWO</span></h3>
+          </div>
+
+          <p class="char-quote">「2人目のキャラクターの象徴的なセリフをここに入れます。」</p>
+
+          <dl class="char-specs">
+            <div><dt>年齢</dt><dd>20歳</dd></div>
+            <div><dt>身長</dt><dd>182cm</dd></div>
+            <div><dt>誕生日</dt><dd>3月12日</dd></div>
+            <div><dt>一人称 / 二人称</dt><dd>俺 / お前</dd></div>
+          </dl>
+
+          <div class="char-desc">
+            <h4>人物像・性格</h4>
+            <p>
+              `reverse` クラスが付いているため、画像とテキストの配置が左右逆になり、
+              ページ全体にリズム感が生まれます。
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 世界観・ロアセクション -->
+    <section id="world" class="section">
+      <h2 class="section-title">WORLD &amp; LORE<span>世界観・用語</span></h2>
+      <div class="lore-grid">
+        <div class="lore-item">
+          <h3>用語・組織名 01</h3>
+          <p>舞台となる街や組織、特殊なルールなどの解説を簡潔にまとめます。</p>
+        </div>
+        <div class="lore-item">
+          <h3>用語・組織名 02</h3>
+          <p>物語の鍵となるアイテムや、世界観独自の法則などを記載します。</p>
+        </div>
+        <div class="lore-item">
+          <h3>時系列・あらすじ</h3>
+          <p>物語が始まるまでの簡単な経緯や、現在の状況について説明します。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ギャラリーセクション -->
+    <section id="gallery" class="section">
+      <h2 class="section-title">GALLERY<span>イラスト・ビジュアル</span></h2>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="https://placehold.jp/600x400/1a1a24/8e8ea0.png?text=Illustration+01" alt="イラスト1">
+          <figcaption>イラストのタイトルやメモ 01</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://placehold.jp/600x400/1a1a24/8e8ea0.png?text=Illustration+02" alt="イラスト2">
+          <figcaption>イラストのタイトルやメモ 02</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="https://placehold.jp/600x400/1a1a24/8e8ea0.png?text=Illustration+03" alt="イラスト3">
+          <figcaption>イラストのタイトルやメモ 03</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <p>&copy; 2026 あなたの名前・サークル名</p>
+  </footer>
+
+</body>
+</html>
